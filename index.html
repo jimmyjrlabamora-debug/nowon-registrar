@@ -3,81 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Download Nowon Registrar</title>
-<meta name="description" content="Download the latest Nowon Registrar for Windows – Nowon World Mission Bible School.">
+<title>Nowon Registrar – download for Windows and Mac</title>
+<meta name="description" content="Download Nowon Registrar for Windows and Mac: courses, grades, student records and transcripts of Nowon World Mission Bible School.">
+<meta property="og:title" content="Nowon Registrar">
+<meta property="og:description" content="Courses, grades, student records and transcripts of Nowon World Mission Bible School. For Windows and Mac.">
+<meta property="og:image" content="https://jimmyjrlabamora-debug.github.io/nowon-registrar/logo.png">
 <link rel="icon" href="favicon-32.png">
 <style>
-  :root { --navy:#1F3864; --blue:#0070C0; --light:#EAF1FB; --gold:#FFC000; --bg:#F5F7FB; --text:#1B2433; --muted:#5B6B82; --line:#B8C4D6; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
-  header { background:var(--navy); color:#fff; padding:28px 20px 34px; text-align:center; border-bottom:5px solid var(--gold); }
-  header img { width:84px; height:84px; background:#fff; border-radius:50%; padding:6px; }
-  header h1 { margin:12px 0 2px; font-size:1.9rem; letter-spacing:.3px; }
-  header p { margin:0; opacity:.85; }
-  main { max-width:720px; margin:-22px auto 40px; padding:0 16px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; margin-bottom:18px; box-shadow:0 2px 8px rgba(31,56,100,.07); }
-  .download { text-align:center; }
-  .btn { display:inline-block; background:var(--blue); color:#fff; text-decoration:none; font-size:1.2rem; font-weight:600;
-         padding:15px 30px; border-radius:10px; margin:6px 0 10px; }
-  .btn:hover, .btn:focus { background:var(--navy); }
-  .ver { color:var(--muted); font-size:.95rem; margin:0; }
-  .ver b { color:var(--text); }
-  h2 { color:var(--navy); font-size:1.15rem; margin:0 0 10px; }
-  ol { margin:0; padding-left:22px; }
-  li { margin:6px 0; }
-  .note { background:var(--light); border-left:4px solid var(--gold); padding:12px 14px; border-radius:6px; margin-top:14px; font-size:.95rem; }
+  :root { color-scheme: only light; --navy:#1F3864; --deep:#14264A; --blue:#0070C0; --light:#EAF1FB; --gold:#FFC000; --bg:#F5F7FB; --text:#1B2433; --muted:#5B6B82; --line:#CBD6E6; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; scroll-padding-top:76px; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
   a { color:var(--blue); }
-  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:0 16px 30px; }
+  img { max-width:100%; height:auto; display:block; }
+  .wrap { max-width:1140px; margin:0 auto; padding:0 20px; }
+  :focus-visible { outline:3px solid var(--gold); outline-offset:3px; border-radius:6px; }
+
+  nav { position:sticky; top:0; z-index:5; background:var(--deep); }
+  nav .wrap { display:flex; align-items:center; gap:18px; min-height:60px; }
+  .brand { display:flex; align-items:center; gap:11px; color:#fff; text-decoration:none; font-weight:700; white-space:nowrap; }
+  .brand img { width:36px; height:36px; border-radius:50%; background:#fff; object-fit:contain; }
+  nav .links { margin-left:auto; display:flex; gap:22px; font-size:16px; }
+  nav .links a { color:#C9D6EA; text-decoration:none; }
+  nav .links a:hover { color:#fff; text-decoration:underline; }
+
+  .btn { display:inline-flex; align-items:center; gap:10px; background:var(--gold); color:var(--deep); text-decoration:none; font-weight:700; border-radius:11px; padding:14px 26px; font-size:19px; line-height:1.3; }
+  .btn:hover { background:#FFD24D; }
+  .btn svg { width:20px; height:20px; flex:none; }
+  .btn.small { padding:8px 16px; font-size:16px; color:var(--deep); }
+  .btn.alt { background:rgba(255,255,255,.1); color:#fff; border:1px solid rgba(255,255,255,.45); font-size:17px; padding:11px 20px; }
+  .btn.alt:hover { background:rgba(255,255,255,.2); }
+  .btn.blue { background:var(--blue); color:#fff; font-size:17px; padding:12px 22px; }
+  .btn.blue:hover { background:var(--navy); }
+
+  /* the picture of the program lies half on the blue */
+  .hero { position:relative; padding:58px 0 0; text-align:center; color:#fff; background:linear-gradient(var(--deep), var(--navy) 60%, #27457a); }
+  .hero::after { content:""; position:absolute; inset:auto 0 0; height:min(24vw, 270px); background:var(--bg); border-top:5px solid var(--gold); }
+  .hero h1 { font-size:clamp(36px, 5.4vw, 56px); line-height:1.1; margin:0 0 14px; }
+  .hero .lead { font-size:clamp(18px, 2vw, 21px); color:#DCE5F3; max-width:740px; margin:0 auto 28px; }
+  .hero a:not(.btn) { color:#FFE08A; }
+  .meta { color:#C9D6EA; font-size:16px; margin:12px 0 0; }
+  .macs { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:24px; }
+  .shot { position:relative; z-index:1; max-width:1000px; margin:44px auto 0; }
+  .shot > a { display:block; border-radius:12px; overflow:hidden; border:1px solid #B8C4D6; box-shadow:0 22px 55px rgba(20,38,74,.35); }
+  .phone { position:absolute; right:-26px; bottom:-34px; width:17%; min-width:92px; border:5px solid #101A2E; border-radius:20px; overflow:hidden; box-shadow:0 14px 34px rgba(20,38,74,.45); }
+
+  section { padding:64px 0; }
+  section.white { background:#fff; border-block:1px solid var(--line); }
+  h2 { font-size:clamp(26px, 3.2vw, 32px); line-height:1.25; margin:0 0 10px; color:var(--navy); }
+  .sub { color:var(--muted); margin:0 0 32px; max-width:760px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 2px 10px rgba(31,56,100,.07); }
+  .pic { display:block; aspect-ratio:16/10; overflow:hidden; background:#DCE3EE; border-bottom:1px solid var(--line); cursor:zoom-in; }
+  .pic img { width:calc(100% * var(--zoom, 1.5)); max-width:none; margin:calc(-1% * var(--up, 0)) 0 0 calc(-1% * var(--left, 0)); transition:opacity .2s; }
+  .pic:hover img { opacity:.9; }
+  .card .txt { padding:16px 20px 20px; }
+  .card h3 { margin:0 0 6px; font-size:20px; line-height:1.3; color:var(--navy); }
+  .card p { margin:0; font-size:16px; }
+
+  .two { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:26px 40px; }
+  .two.middle { align-items:center; }
+  .two .shot { margin:0 26px 34px 0; }
+  .actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 22px; margin-top:22px; }
+  .box { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px 26px; }
+  .box h3 { margin:0 0 12px; font-size:21px; color:var(--navy); }
+  .box ul { margin:0; padding-left:22px; }
+  .box li { margin:7px 0; }
+  ol.steps { list-style:none; margin:0; padding:0; counter-reset:n; }
+  ol.steps li { counter-increment:n; position:relative; margin:12px 0; padding-left:42px; }
+  ol.steps li::before { content:counter(n); position:absolute; left:0; top:1px; width:28px; height:28px; border-radius:7px; background:var(--navy); color:#fff; font-weight:700; font-size:15px; line-height:28px; text-align:center; }
+  .small { font-size:15px; color:var(--muted); }
+  .note { margin:26px 0 0; padding:14px 18px; background:var(--light); border-left:5px solid var(--gold); border-radius:8px; }
+  [hidden] { display:none !important; }
+
+  footer { background:var(--deep); color:#C9D6EA; padding:34px 0 46px; font-size:15px; }
+  footer p { margin:7px 0; }
+  footer a { color:#fff; }
+
+  dialog { padding:0; border:0; background:none; max-width:96vw; max-height:96vh; cursor:zoom-out; }
+  dialog::backdrop { background:rgba(14,24,46,.86); }
+  dialog img { max-width:96vw; max-height:96vh; width:auto; border-radius:10px; }
+
+  @media (max-width:1100px) { .phone { right:-8px; } }
+  @media (max-width:860px) {
+    nav .links { display:none; }
+    nav .btn { margin-left:auto; }
+    .two { grid-template-columns:minmax(0, 1fr); }
+    section { padding:48px 0; }
+    .hero { padding-top:42px; }
+    .phone { bottom:-26px; border-width:4px; border-radius:16px; }
+    .two .shot { margin:0 6px 26px 0; }
+  }
+  @media (max-width:480px) { .btn { width:100%; justify-content:center; } nav .btn { width:auto; } .box { padding:20px 18px; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
 <body>
-<header>
-  <img src="logo.png" alt="Nowon World Mission Bible School">
-  <h1>Nowon Registrar</h1>
-  <p>Nowon World Mission Bible School</p>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.png" alt="" width="172" height="170">Nowon Registrar</a>
+    <div class="links"><a href="#features">What it does</a><a href="#teachers">For teachers</a><a href="#install">Install</a><a href="guide/">User Guide</a></div>
+    <a class="btn small" href="#download">Download</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Nowon Registrar</h1>
+    <p class="lead">The registrar’s program of Nowon World Mission Bible School: all courses, grades and student records in one place. The teachers send their grades online.</p>
+    <div id="download">
+      <a class="btn" data-app="registrar" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Setup.zip"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-5-4 5 5 5-5M3 17.5h14" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Download for Windows</a>
+      <p class="meta" id="win">Windows 10 or 11</p>
+      <div class="macs">
+        <a class="btn alt" data-app="registrar-mac-arm64" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-AppleSilicon.dmg"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-5-4 5 5 5-5M3 17.5h14" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Mac with Apple chip</a>
+        <a class="btn alt" data-app="registrar-mac-x64" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-Intel.dmg"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-5-4 5 5 5-5M3 17.5h14" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Mac with Intel processor</a>
+      </div>
+      <p class="meta"><span id="mac">macOS 11 or newer</span> · <a href="#on-a-mac">Which Mac do I have?</a></p>
+    </div>
+    <div class="shot">
+      <a href="img/tour.webp" data-large><img src="img/tour.webp" width="2000" height="1137" alt="The main window of Nowon Registrar with the list of courses: school year, title, teacher, number of students, class GPA and status"></a>
+      <div class="phone"><img src="img/t-phone.webp" width="780" height="1560" alt="The teachers’ web app on a phone: a class list with a grade for each student"></div>
+    </div>
+  </div>
 </header>
 
-<main>
-  <section class="card download">
-    <a class="btn" id="dl" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Setup.zip">⬇ Download for Windows</a>
-    <p class="ver" id="ver">Always the latest version</p>
-  </section>
+<section id="features">
+  <div class="wrap">
+    <h2>Everything for the registrar’s office</h2>
+    <p class="sub">From the class list to the Transcript of Records. Click a picture to see it large.</p>
+    <div class="grid">
+      <div class="card"><a class="pic" href="img/gradebook.webp" data-large><img src="img/gradebook.webp" width="2000" height="1074" loading="lazy" alt="The gradebook of a course with the grades of ten students" style="--zoom:1.55"></a>
+        <div class="txt"><h3>Grades, computed for you</h3><p>Scores for quizzes, exams and projects, or a grade typed directly. The program computes the final grade, the letter and the class GPA with the school’s grading system.</p></div></div>
+      <div class="card"><a class="pic" href="img/online.webp" data-large><img src="img/online.webp" width="2000" height="1061" loading="lazy" alt="The page Online Grades: which courses were sent to the teachers and which grades came back" style="--zoom:1.6; --left:22.6; --up:6"></a>
+        <div class="txt"><h3>Teachers send grades online</h3><p>Send a course to its teacher with one click. The teacher types the grades on a tablet, a phone or a computer, and sends them back to you.</p></div></div>
+      <div class="card"><a class="pic" href="img/registry.webp" data-large><img src="img/registry.webp" width="1800" height="1166" loading="lazy" alt="The Grades Registry and the Students Registry of a course, side by side" style="--zoom:1.45; --left:.5"></a>
+        <div class="txt"><h3>Registries, ready to sign</h3><p>The Grades Registry and the Students Registry of every course, in the school’s own layout, as a PDF to print. Grade slips too.</p></div></div>
+      <div class="card"><a class="pic" href="img/students.webp" data-large><img src="img/students.webp" width="2000" height="1137" loading="lazy" alt="The list of all students with number, batch, program and status" style="--zoom:1.55; --left:23.5; --up:6.3"></a>
+        <div class="txt"><h3>All students in one list</h3><p>Student numbers, batches, programs and photos. Correct a name once, and it is right in every course.</p></div></div>
+      <div class="card"><a class="pic" href="img/transcript.webp" data-large><img src="img/transcript.webp" width="1120" height="1432" loading="lazy" alt="A printed Transcript of Records" style="--zoom:1.12; --left:6; --up:2"></a>
+        <div class="txt"><h3>Transcript of Records</h3><p>The complete record of a student or graduate, also with the grades from before this program, printed as the official transcript.</p></div></div>
+      <div class="card"><a class="pic" href="img/reports.webp" data-large><img src="img/reports.webp" width="2000" height="1137" loading="lazy" alt="The page Reports with an honor roll" style="--zoom:1.55; --left:23.5; --up:6.3"></a>
+        <div class="txt"><h3>Lists and reports</h3><p>Honor roll, enrolled students, graduates, failed and incomplete grades, and more. Print them, or work with them in Excel.</p></div></div>
+      <div class="card"><a class="pic" href="img/shared.webp" data-large><img src="img/shared.webp" width="2000" height="1137" loading="lazy" alt="Shared Records are turned on" style="--zoom:1.55; --left:23.5; --up:6.3"></a>
+        <div class="txt"><h3>The same on every computer</h3><p>One computer in the office and one at home? With Shared Records, both have the same records. Each one also works without internet.</p></div></div>
+      <div class="card"><a class="pic" href="img/import-excel.webp" data-large><img src="img/import-excel.webp" width="2000" height="961" loading="lazy" alt="Three old Excel grade sheets are brought in, with a check of their grades" style="--zoom:1.5; --up:4"></a>
+        <div class="txt"><h3>Your old Excel sheets</h3><p>Bring in the grade sheets of earlier years. Every sheet becomes a course, and the program checks the grades against the workbook.</p></div></div>
+      <div class="card"><a class="pic" href="img/backup.webp" data-large><img src="img/backup.webp" width="2000" height="1137" loading="lazy" alt="The buttons for backups in School &amp; Data" style="--zoom:1.6; --left:24.2; --up:6.5"></a>
+        <div class="txt"><h3>Backs up by itself</h3><p>Each time you close the program, it saves a backup and keeps the last 20. A password keeps others out of the program.</p></div></div>
+    </div>
+  </div>
+</section>
 
-  <section class="card">
-    <h2>How to install</h2>
-    <ol>
-      <li>Click <b>Download for Windows</b> above and open the downloaded <b>NowonRegistrar-Setup.zip</b>.</li>
-      <li>Double-click <b>NowonRegistrar-Setup-….exe</b> inside it.</li>
-      <li>If Windows says <i>“Windows protected your PC”</i>, click <b>More info</b>, then <b>Run anyway</b>.</li>
-      <li>Follow the steps. Nowon Registrar is added to the Start menu (and the Desktop if you tick the box).</li>
-    </ol>
-    <div class="note"><b>Updating?</b> In Nowon Registrar, choose <b>Help ▸ Check for Updates</b>. If your version does not have it (older than 3.3.0), download and run the new setup the same way. Your records are kept.</div>
-  </section>
+<section id="teachers" class="white">
+  <div class="wrap two middle">
+    <div>
+      <h2>Teachers do not need this program</h2>
+      <p>They open the web app <b>nowon-gradebook.web.app</b> on a tablet, a phone or a computer, and sign in with the Teacher ID and the PIN from the registrar. There is nothing to install.</p>
+      <p>Teachers see only their own courses. They can type grades without internet too, and send them later.</p>
+      <div class="actions"><a class="btn blue" href="https://nowon-gradebook.web.app">Open the teachers’ web app</a><a href="guide/#t-signin">How it works, with pictures</a></div>
+    </div>
+    <div class="shot">
+      <a href="img/t-grades.webp" data-large><img src="img/t-grades.webp" width="2000" height="1500" loading="lazy" alt="A teacher types grades in the web app on a tablet"></a>
+    </div>
+  </div>
+</section>
 
-  <section class="card">
-    <h2>Teachers</h2>
-    <p style="margin:0">Teachers do not need this app. Open the Gradebook at
-      <a href="https://nowon-gradebook.web.app">nowon-gradebook.web.app</a> on a tablet, phone or computer.</p>
-  </section>
-</main>
+<section id="install">
+  <div class="wrap">
+    <h2>Install it</h2>
+    <p class="sub">Windows and macOS warn you the first time, because the program has no paid certificate. The steps show you what to click.</p>
+    <div class="two">
+      <div class="box">
+        <h3>On Windows</h3>
+        <ol class="steps">
+          <li>Click <b>Download for Windows</b>, and open the downloaded <b>NowonRegistrar-Setup.zip</b>.</li>
+          <li>Double-click the file inside it. Its name begins with <b>NowonRegistrar-Setup</b>.</li>
+          <li>If Windows says “Windows protected your PC”, click <b>More info</b>, then <b>Run anyway</b>.</li>
+          <li>Follow the steps. Nowon Registrar is then in the Start menu, and on the desktop if you tick the box.</li>
+        </ol>
+      </div>
+      <div class="box" id="on-a-mac">
+        <h3>On a Mac</h3>
+        <ol class="steps">
+          <li><b>Which Mac do you have?</b> Open the Apple menu ▸ <b>About This Mac</b>. If it says <b>Chip: Apple M1</b>, M2, M3 or higher, take <a data-app="registrar-mac-arm64" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-AppleSilicon.dmg">Mac with Apple chip</a>. If it says <b>Intel</b>, take <a data-app="registrar-mac-x64" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-Intel.dmg">Mac with Intel processor</a>.</li>
+          <li>Open the downloaded file, and drag <b>Nowon Registrar</b> into the folder <b>Applications</b>.</li>
+          <li>Open Nowon Registrar from Applications. The first time, macOS says that it cannot check the program. Click <b>Done</b>. Then open <b>System Settings ▸ Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. Confirm it with the password of your Mac.<br><span class="small">On macOS 11 to 14: hold <b>Control</b> and click the program, then choose <b>Open</b> and <b>Open</b> again.</span></li>
+        </ol>
+      </div>
+      <div class="box">
+        <h3>What you need</h3>
+        <ul>
+          <li>Windows 10 or 11, or a Mac with macOS 11 (Big Sur) or newer.</li>
+          <li>Internet to send courses and receive grades. Everything else works without it.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>New versions</h3>
+        <ul>
+          <li><b>Windows:</b> a gold bar in the program tells you. Click it, then <b>Update Now</b>.</li>
+          <li><b>Mac:</b> choose <b>Help ▸ Check for Updates</b>. Download the new version here, close the program, drag the new one into Applications and click <b>Replace</b>.</li>
+          <li>Your records are kept.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Do you use a version older than 3.3.0 on Windows? Download the setup here once and run it. After that, the program updates itself.</p>
+  </div>
+</section>
+
+<section id="guide" class="white">
+  <div class="wrap two middle">
+    <div class="shot">
+      <a href="guide/"><img src="img/guide.webp" width="2000" height="1250" loading="lazy" alt="The User Guide with its list of chapters and a picture of the program with numbers"></a>
+    </div>
+    <div>
+      <h2>New to it? The guide shows every step</h2>
+      <p>The User Guide has short chapters with pictures of the real windows, a search and two practice lessons. It is also in the program: <b>Help ▸ User Guide</b>.</p>
+      <div class="actions"><a class="btn blue" href="guide/">Read the User Guide</a><a href="Nowon-Registrar-User-Guide.pdf">As a book to print (PDF)</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" hidden>
+  <div class="wrap">
+    <h2 id="news-title">New in this version</h2>
+    <div class="box"><ul id="news-list"></ul></div>
+  </div>
+</section>
 
 <footer>
-  <a href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases">Older versions</a> ·
-  Windows 10 or 11
+  <div class="wrap">
+    <p><b>Nowon Registrar</b> is made for Nowon World Mission Bible School.</p>
+    <p>The people, grades and photos in the pictures are made up.</p>
+    <p><a href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases">Every version</a></p>
+  </div>
 </footer>
 
+<dialog aria-label="Large picture"><img alt=""></dialog>
+
 <script>
-  // Shows the version number and date of the newest release (the download link itself never changes).
-  fetch("https://api.github.com/repos/jimmyjrlabamora-debug/nowon-registrar/releases/latest")
-    .then(r => r.ok ? r.json() : Promise.reject())
-    .then(rel => {
-      const ver = (rel.tag_name || "").replace(/^v/, "");
-      const when = rel.published_at ? new Date(rel.published_at).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" }) : "";
-      const asset = (rel.assets || []).find(a => a.name === "NowonRegistrar-Setup.zip");
-      const mb = asset ? " · " + (asset.size / 1048576).toFixed(0) + " MB" : "";
-      document.getElementById("ver").innerHTML = "Latest version <b>" + ver + "</b>" + (when ? " · released " + when : "") + mb;
+  // The newest versions, from latest.json (downloads/make_latest.py writes it after each release): number, date, size, the exact
+  // files, and what is new. Without it the buttons work too: their addresses always lead to the newest release.
+  fetch("latest.json?t=" + Date.now(), { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : Promise.reject()))
+    .then(({ apps }) => {
+      const app = (key) => apps.find((a) => a.key === key);
+      const about = (a) => ["Version " + a.version, new Date(a.date).toLocaleDateString("en", { year: "numeric", month: "long", day: "numeric" }),
+        Math.round(a.size / 1048576) + " MB"].join(" · ");
+      for (const a of apps) document.querySelectorAll(`a[data-app="${a.key}"]`).forEach((link) => { link.href = a.url; });
+      const win = app("registrar"), mac = app("registrar-mac-arm64") || app("registrar-mac-x64");
+      if (mac) document.getElementById("mac").textContent = about(mac) + " · macOS 11 or newer";
+      if (!win) return;
+      document.getElementById("win").textContent = about(win) + " · Windows 10 or 11";
+      const news = win.whats_new.split("\n").filter((line) => line.startsWith("- "));
+      if (!news.length) return;
+      document.getElementById("news-title").textContent = "New in version " + win.version;
+      document.getElementById("news-list").append(...news.map((line) => Object.assign(document.createElement("li"), { textContent: line.slice(2) })));
+      document.getElementById("news").hidden = false;
     })
     .catch(() => {});
+
+  // a click shows a picture large; another click, or Esc, closes it
+  const large = document.querySelector("dialog");
+  document.querySelectorAll("a[data-large]").forEach((a) => a.addEventListener("click", (e) => {
+    if (!large.showModal || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    const [img] = large.children, from = a.querySelector("img");
+    img.src = a.href;
+    img.alt = from.alt;
+    large.showModal();
+  }));
+  large.addEventListener("click", () => large.close());
 </script>
 </body>
 </html>

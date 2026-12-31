@@ -1,9 +1,17 @@
-# Nowon Registrar – downloads
+# Nowon Registrar
 
-Download page: **https://jimmyjrlabamora-debug.github.io/nowon-registrar/**
+The registrar's program of Nowon World Mission Bible School, for Windows and Mac.
 
-Latest Windows setup (always the newest version):
-https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Setup.zip
+**Download page: https://jimmyjrlabamora-debug.github.io/nowon-registrar/**
+It has pictures of the program, the steps to install it, and the
+[User Guide](https://jimmyjrlabamora-debug.github.io/nowon-registrar/guide/).
 
-For Nowon World Mission Bible School. This repository only holds the installers; it is updated automatically.
-Teachers do not need this app: they use https://nowon-gradebook.web.app
+| Your computer | Newest version |
+|---|---|
+| Windows 10 or 11 | [NowonRegistrar-Setup.zip](https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Setup.zip) |
+| Mac with Apple chip (M1 or newer) | [NowonRegistrar-Mac-AppleSilicon.dmg](https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-AppleSilicon.dmg) |
+| Mac with Intel processor | [NowonRegistrar-Mac-Intel.dmg](https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-Intel.dmg) |
+
+Teachers do not need this program. They use the web app: https://nowon-gradebook.web.app
+
+This repository only holds the downloads and their page. GitHub fills it by itself, so do not change files here.
