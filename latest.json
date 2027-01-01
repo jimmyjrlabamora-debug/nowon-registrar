@@ -15,26 +15,26 @@
     {
       "key": "registrar-mac-arm64",
       "name": "Nowon Registrar for Mac (Apple chip)",
-      "version": "3.4.1",
-      "tag": "v3.4.1",
+      "version": "3.6.0",
+      "tag": "v3.6.0",
       "file": "NowonRegistrar-Mac-AppleSilicon.dmg",
-      "size": 30366887,
-      "sha256": "5cef90a2e99d2be4581a9b82797410fafeaa0812c18d206615d3942d9f8d3a95",
-      "date": "2027-01-01T03:23:33Z",
-      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.4.1/NowonRegistrar-Mac-AppleSilicon.dmg",
-      "whats_new": "- From January to May, a new course now gets the right academic year. In January 2027, for example, it is 2026-2027.\n- Did you make a course in January with an older version? Then check its academic year: choose the course and click Details…\n- The User Guide now shows how to install the program on a Mac, and it explains the teachers' Android app."
+      "size": 30870976,
+      "sha256": "416801ae1b6f91ab3ebb3dfcf265f81ee60810633bba0fe59c19633968bdd92c",
+      "date": "2027-01-01T12:28:43Z",
+      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.6.0/NowonRegistrar-Mac-AppleSilicon.dmg",
+      "whats_new": "- The window of a course is simpler: one page with the students, one grade for each component, and the final grade. Click Open Grades to see it.\n- The scores of quizzes and exams stay with the teachers, in Nowon Gradebook. You receive the grade of each component and the final grade.\n- You can still type the grade of a component yourself, for a correction or when a teacher gives you grades on paper.\n- Your courses keep their final grades. Scores that you typed before are still on the grade slips. Old Excel sheets now come in with one grade for each component.\n- Do two classes study together, for example First Year and Third Year? You can now import both courses, and both stay. Before, one put the other away. The lists show the year level behind the title.\n- You can now delete courses with their grades: one or several at once, also finalized ones, and those that are only online.\n- Is a course there twice? Tick \"Only possible duplicates\" on Courses or Online Grades. Before you delete one of the two, the program compares the final grades of both.\n- Is a teacher there twice? Select both names on Teachers and click Merge Duplicates… Their courses, grades and sign-ins become one. You can also delete a teacher.\n- File ▸ Restore Deleted… brings back what you deleted by mistake.\n- Do you use Nowon Registrar on several computers? Install this version on all of them. An older one brings deleted names back as \"Inactive\".\n- On a Mac, the program now goes online. Older versions said \"No internet connection\" although the internet worked: you could not sign in or look for a new version.\n- Do you have a Mac with version 3.4.1 or older? It cannot tell you about this version. Download it here once, and put it in the place of the old one.\n- Import Grades… now tells you when a teacher has not sent the grades yet. Before, it could take the empty class list.\n- For teachers: Nowon Gradebook has a button Home on every page, and each course shows its year level. After Import Excel, Send all now sends the grades again."
     },
     {
       "key": "registrar-mac-x64",
       "name": "Nowon Registrar for Mac (Intel)",
-      "version": "3.4.1",
-      "tag": "v3.4.1",
+      "version": "3.6.0",
+      "tag": "v3.6.0",
       "file": "NowonRegistrar-Mac-Intel.dmg",
-      "size": 31892611,
-      "sha256": "65aea83b56cbf4184c12c0f52afb6c78ae73e1f58fa265475a3e2f73162010b2",
-      "date": "2027-01-01T03:23:33Z",
-      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.4.1/NowonRegistrar-Mac-Intel.dmg",
-      "whats_new": "- From January to May, a new course now gets the right academic year. In January 2027, for example, it is 2026-2027.\n- Did you make a course in January with an older version? Then check its academic year: choose the course and click Details…\n- The User Guide now shows how to install the program on a Mac, and it explains the teachers' Android app."
+      "size": 32375088,
+      "sha256": "6511cc317f25a2c1d9312da5b741048616c80c9e76887bdaeda0de536e6771af",
+      "date": "2027-01-01T12:28:43Z",
+      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.6.0/NowonRegistrar-Mac-Intel.dmg",
+      "whats_new": "- The window of a course is simpler: one page with the students, one grade for each component, and the final grade. Click Open Grades to see it.\n- The scores of quizzes and exams stay with the teachers, in Nowon Gradebook. You receive the grade of each component and the final grade.\n- You can still type the grade of a component yourself, for a correction or when a teacher gives you grades on paper.\n- Your courses keep their final grades. Scores that you typed before are still on the grade slips. Old Excel sheets now come in with one grade for each component.\n- Do two classes study together, for example First Year and Third Year? You can now import both courses, and both stay. Before, one put the other away. The lists show the year level behind the title.\n- You can now delete courses with their grades: one or several at once, also finalized ones, and those that are only online.\n- Is a course there twice? Tick \"Only possible duplicates\" on Courses or Online Grades. Before you delete one of the two, the program compares the final grades of both.\n- Is a teacher there twice? Select both names on Teachers and click Merge Duplicates… Their courses, grades and sign-ins become one. You can also delete a teacher.\n- File ▸ Restore Deleted… brings back what you deleted by mistake.\n- Do you use Nowon Registrar on several computers? Install this version on all of them. An older one brings deleted names back as \"Inactive\".\n- On a Mac, the program now goes online. Older versions said \"No internet connection\" although the internet worked: you could not sign in or look for a new version.\n- Do you have a Mac with version 3.4.1 or older? It cannot tell you about this version. Download it here once, and put it in the place of the old one.\n- Import Grades… now tells you when a teacher has not sent the grades yet. Before, it could take the empty class list.\n- For teachers: Nowon Gradebook has a button Home on every page, and each course shows its year level. After Import Excel, Send all now sends the grades again."
     },
     {
       "key": "android",
