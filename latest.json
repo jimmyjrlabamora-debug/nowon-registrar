@@ -35,6 +35,18 @@
       "date": "2026-12-31T16:12:26Z",
       "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.4.0/NowonRegistrar-Mac-Intel.dmg",
       "whats_new": "- The User Guide is now a tutorial: short chapters with numbered steps and pictures of the real windows. Open it with Help ▸ User Guide.\n- The guide has a search, two practice lessons, and a checklist for the whole term.\n- Buttons and texts that were cut off in smaller windows are complete again.\n- Nowon Registrar for Mac can be downloaded here too."
+    },
+    {
+      "key": "android",
+      "name": "Nowon Gradebook for Android",
+      "version": "3.3.1",
+      "tag": "android",
+      "file": "NowonGradebook.apk",
+      "size": 4550031,
+      "sha256": "03349fcfc37bea7aca745178952d6aafe81eee539def5f447fe997a94c05a33a",
+      "date": "2027-01-01T01:37:29Z",
+      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/android/NowonGradebook.apk",
+      "whats_new": ""
     }
   ]
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nowon Registrar – download for Windows and Mac</title>
-<meta name="description" content="Download Nowon Registrar for Windows and Mac: courses, grades, student records and transcripts of Nowon World Mission Bible School.">
+<meta name="description" content="Download Nowon Registrar for Windows and Mac: courses, grades, student records and transcripts of Nowon World Mission Bible School. Also the teachers’ app for Android.">
 <meta property="og:title" content="Nowon Registrar">
 <meta property="og:description" content="Courses, grades, student records and transcripts of Nowon World Mission Bible School. For Windows and Mac.">
 <meta property="og:image" content="https://jimmyjrlabamora-debug.github.io/nowon-registrar/logo.png">
@@ -64,6 +64,7 @@
   .two { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:26px 40px; }
   .two.middle { align-items:center; }
   .two .shot { margin:0 26px 34px 0; }
+  #android { margin-top:48px; }
   .actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 22px; margin-top:22px; }
   .box { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px 26px; }
   .box h3 { margin:0 0 12px; font-size:21px; color:var(--navy); }
@@ -119,6 +120,7 @@
         <a class="btn alt" data-app="registrar-mac-x64" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/latest/download/NowonRegistrar-Mac-Intel.dmg"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-5-4 5 5 5-5M3 17.5h14" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Mac with Intel processor</a>
       </div>
       <p class="meta"><span id="mac">macOS 11 or newer</span> · <a href="#on-a-mac">Which Mac do I have?</a></p>
+      <p class="meta">Are you a teacher? <a href="#teachers">This is for you</a></p>
     </div>
     <div class="shot">
       <a href="img/tour.webp" data-large><img src="img/tour.webp" width="2000" height="1137" alt="The main window of Nowon Registrar with the list of courses: school year, title, teacher, number of students, class GPA and status"></a>
@@ -155,15 +157,39 @@
 </section>
 
 <section id="teachers" class="white">
-  <div class="wrap two middle">
-    <div>
-      <h2>Teachers do not need this program</h2>
-      <p>They open the web app <b>nowon-gradebook.web.app</b> on a tablet, a phone or a computer, and sign in with the Teacher ID and the PIN from the registrar. There is nothing to install.</p>
-      <p>Teachers see only their own courses. They can type grades without internet too, and send them later.</p>
-      <div class="actions"><a class="btn blue" href="https://nowon-gradebook.web.app">Open the teachers’ web app</a><a href="guide/#t-signin">How it works, with pictures</a></div>
+  <div class="wrap">
+    <div class="two middle">
+      <div>
+        <h2>Teachers do not need this program</h2>
+        <p>They open the web app <b>nowon-gradebook.web.app</b> on a tablet, a phone or a computer, and sign in with the Teacher ID and the PIN from the registrar. There is nothing to install.</p>
+        <p>Teachers see only their own courses. They can type grades without internet too, and send them later.</p>
+        <div class="actions"><a class="btn blue" href="https://nowon-gradebook.web.app">Open the teachers’ web app</a><a href="guide/#t-signin">How it works, with pictures</a></div>
+      </div>
+      <div class="shot">
+        <a href="img/t-grades.webp" data-large><img src="img/t-grades.webp" width="2000" height="1500" loading="lazy" alt="A teacher types grades in the web app on a tablet"></a>
+      </div>
     </div>
-    <div class="shot">
-      <a href="img/t-grades.webp" data-large><img src="img/t-grades.webp" width="2000" height="1500" loading="lazy" alt="A teacher types grades in the web app on a tablet"></a>
+    <div class="two" id="android">
+      <div class="box">
+        <h3>There is also an Android app</h3>
+        <p>It has the same pages and the same sign-in. Most teachers do not need it: the web app does the same, and it is always the newest version.</p>
+        <p><a class="btn blue" data-app="android" href="https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/android/NowonGradebook.apk"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-5-4 5 5 5-5M3 17.5h14" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>Download for Android</a></p>
+        <p class="small" id="apk">For tablets and phones with Android 7 or newer</p>
+        <ul>
+          <li><b>New versions:</b> the app tells you. Tap <b>Download</b>, and install the new one over the old one. Do not delete the old one first: grades that are not online yet would be lost.</li>
+          <li><b>Android does not install it?</b> Then use the web app in Chrome.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Install the Android app</h3>
+        <ol class="steps">
+          <li>Open this page on the tablet or phone, and tap <b>Download for Android</b>. If Chrome warns you, tap <b>Download anyway</b>.</li>
+          <li>Tap <b>Open</b>. Or open the app <b>Files</b>, then <b>Downloads</b>, and tap <b>NowonGradebook.apk</b>.</li>
+          <li>The first time, Android does not allow it yet. Tap <b>Settings</b>, turn on <b>Allow from this source</b>, and go back.</li>
+          <li>Tap <b>Install</b>, then <b>Open</b>. Sign in with the Teacher ID and the PIN from the registrar.</li>
+        </ol>
+        <p class="small">If Google Play Protect asks you first, tap <b>Scan app</b>.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -250,8 +276,9 @@
       const about = (a) => ["Version " + a.version, new Date(a.date).toLocaleDateString("en", { year: "numeric", month: "long", day: "numeric" }),
         Math.round(a.size / 1048576) + " MB"].join(" · ");
       for (const a of apps) document.querySelectorAll(`a[data-app="${a.key}"]`).forEach((link) => { link.href = a.url; });
-      const win = app("registrar"), mac = app("registrar-mac-arm64") || app("registrar-mac-x64");
+      const win = app("registrar"), mac = app("registrar-mac-arm64") || app("registrar-mac-x64"), android = app("android");
       if (mac) document.getElementById("mac").textContent = about(mac) + " · macOS 11 or newer";
+      if (android) document.getElementById("apk").textContent = about(android) + " · Android 7 or newer";
       if (!win) return;
       document.getElementById("win").textContent = about(win) + " · Windows 10 or 11";
       const news = win.whats_new.split("\n").filter((line) => line.startsWith("- "));
