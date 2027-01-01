@@ -3,14 +3,14 @@
     {
       "key": "registrar",
       "name": "Nowon Registrar for Windows",
-      "version": "3.4.0",
-      "tag": "v3.4.0",
+      "version": "3.4.1",
+      "tag": "v3.4.1",
       "file": "NowonRegistrar-Setup.zip",
-      "size": 25515155,
-      "sha256": "6fcdb959bda10158cd27fcb5197d989f629418c1becdc57a393abf31bd87f9b1",
-      "date": "2026-12-31T16:12:26Z",
-      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.4.0/NowonRegistrar-Setup.zip",
-      "whats_new": "- The User Guide is now a tutorial: short chapters with numbered steps and pictures of the real windows. Open it with Help ▸ User Guide.\n- The guide has a search, two practice lessons, and a checklist for the whole term.\n- Buttons and texts that were cut off in smaller windows are complete again.\n- Nowon Registrar for Mac can be downloaded here too."
+      "size": 25509762,
+      "sha256": "fca1fa4f1a72f036d91fe41b2b3eec02896e2995a4d6b5871be9b72706f43442",
+      "date": "2027-01-01T03:23:33Z",
+      "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/v3.4.1/NowonRegistrar-Setup.zip",
+      "whats_new": "- From January to May, a new course now gets the right academic year. In January 2027, for example, it is 2026-2027.\n- Did you make a course in January with an older version? Then check its academic year: choose the course and click Details…\n- The User Guide now shows how to install the program on a Mac, and it explains the teachers' Android app."
     },
     {
       "key": "registrar-mac-arm64",
