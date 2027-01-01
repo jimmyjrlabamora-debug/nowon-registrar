@@ -39,12 +39,12 @@
     {
       "key": "android",
       "name": "Nowon Gradebook for Android",
-      "version": "3.3.1",
+      "version": "3.6.0",
       "tag": "android",
       "file": "NowonGradebook.apk",
-      "size": 4550031,
-      "sha256": "03349fcfc37bea7aca745178952d6aafe81eee539def5f447fe997a94c05a33a",
-      "date": "2027-01-01T01:37:29Z",
+      "size": 4580967,
+      "sha256": "2a2629a36afd5990c819a933462e377bc916c53279ec3050b1e2b2f6383f3687",
+      "date": "2027-01-01T13:15:42Z",
       "url": "https://github.com/jimmyjrlabamora-debug/nowon-registrar/releases/download/android/NowonGradebook.apk",
       "whats_new": ""
     }
